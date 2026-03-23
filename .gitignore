@@ -1,0 +1,34 @@
+# STM32CubeIDE / Eclipse
+.settings/
+*.metadata
+*.iml
+*.iws
+CM4/
+out/
+Debug/
+Release/
+Objects/
+Listings/
+# Binaries
+*.elf
+*.hex
+*.bin
+*.map
+*.s19
+*.lst
+
+*.ioc
+*.mxproject
+SW4STM32/
+STM32CubeIDE/
+
+**/*.o
+**/*.d
+**/*.su
+**/build/
+**/dist/
+
+.vscode/
+.idea/
+*.swp
+*.swo
